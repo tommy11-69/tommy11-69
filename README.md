@@ -14,9 +14,9 @@
 
 *Building production ERP software, AI-powered media & marketing agents, WhatsApp Cloud API platforms, and mobile apps.*
 
-[![Website](https://img.shields.io/badge/Website-zablox--tech.pages.dev-0F172A?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://zablox-tech.pages.dev)
-[![GitHub](https://img.shields.io/badge/GitHub-tommy11--69-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tommy11-69)
-[![Email](https://img.shields.io/badge/Contact-Let's%20Talk-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@zablox.tech)
+<a href="https://zablox-tech.pages.dev" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Website-zablox--tech.pages.dev-0F172A?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Website" /></a>
+<a href="https://github.com/tommy11-69" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-tommy11--69-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="mailto:hello@zablox.tech" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Contact-Let's%20Talk-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -62,12 +62,12 @@ I design and ship **end-to-end software systems** that connect operations, marke
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/tommy11-69/ezuchi-app">📱 Ezuchi</a></h3>
+      <h3><a href="https://github.com/tommy11-69/ezuchi-app" target="_blank" rel="noopener noreferrer">📱 Ezuchi</a></h3>
       <p><b>Offline-First Productivity Suite</b> — Habit tracker, daily planner, journaling, meditation audio, and vision board built with reactive state and local NoSQL storage.</p>
       <p><code>Flutter</code> · <code>Dart</code> · <code>Riverpod</code> · <code>Hive</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://chain-reaction-1.onrender.com/">🎮 Chain Reaction</a></h3>
+      <h3><a href="https://chain-reaction-1.onrender.com/" target="_blank" rel="noopener noreferrer">🎮 Chain Reaction</a></h3>
       <p><b>Real-Time Multiplayer Strategy Game</b> — Dark psychedelic tactical cascade game with Socket.IO rooms, custom commentary engine, and 30/30 passing unit tests.</p>
       <p><code>Node.js</code> · <code>Express</code> · <code>Socket.IO</code> · <code>HTML5/CSS3</code></p>
     </td>
@@ -80,10 +80,10 @@ I design and ship **end-to-end software systems** that connect operations, marke
 
 | Website / Brand | Description | Stack |
 | :--- | :--- | :--- |
-| **[Udhayaa Textiles](https://udhayaatextiles.com)** | Corporate apparel manufacturing & digital PDF catalog platform with programmatic SEO landing pages and inquiry backend | `HTML5` · `Tailwind CSS` · `Node.js` · `FastAPI` |
-| **[Zablox Technologies](https://zablox-tech.pages.dev)** | Agency website showcasing web, CRM, WhatsApp, and AI growth systems with interactive growth audit flows | `HTML5` · `Tailwind CSS` · `Next.js` · `Framer Motion` |
-| **[Udhayaa Textile Processing (UTP)](https://woven.udhayaatextiles.com)** | Export-grade B2B fabric dyeing & printing website featuring custom Web Components and quote validation | `HTML5` · `Vanilla JS` · `Tailwind CSS` |
-| **[PALMO (Shriram Coconut Products)](https://palmo-storefront-development.myshopify.com/)** | B2B product showcase & Shopify storefront for 5-star hotel kitchens with editorial typography and interactive scrollytelling | `Shopify` · `HTML5` · `CSS3` · `Vanilla JS` |
+| <a href="https://udhayaatextiles.com" target="_blank" rel="noopener noreferrer"><b>Udhayaa Textiles</b></a> | Corporate apparel manufacturing & digital PDF catalog platform with programmatic SEO landing pages and inquiry backend | `HTML5` · `Tailwind CSS` · `Node.js` · `FastAPI` |
+| <a href="https://zablox-tech.pages.dev" target="_blank" rel="noopener noreferrer"><b>Zablox Technologies</b></a> | Agency website showcasing web, CRM, WhatsApp, and AI growth systems with interactive growth audit flows | `HTML5` · `Tailwind CSS` · `Next.js` · `Framer Motion` |
+| <a href="https://woven.udhayaatextiles.com" target="_blank" rel="noopener noreferrer"><b>Udhayaa Textile Processing (UTP)</b></a> | Export-grade B2B fabric dyeing & printing website featuring custom Web Components and quote validation | `HTML5` · `Vanilla JS` · `Tailwind CSS` |
+| <a href="https://palmo-storefront-development.myshopify.com/" target="_blank" rel="noopener noreferrer"><b>PALMO (Shriram Coconut Products)</b></a> | B2B product showcase & Shopify storefront for 5-star hotel kitchens with editorial typography and interactive scrollytelling | `Shopify` · `HTML5` · `CSS3` · `Vanilla JS` |
 | **Developer Portfolio & Web Archive** | Personal frontend/UI portfolio alongside early multi-page builds (`TechNova`, `Hotel Project`) | `HTML5` · `CSS3` · `Vanilla JS` |
 
 ---
